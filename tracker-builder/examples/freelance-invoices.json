@@ -1,0 +1,25 @@
+{
+  "title": "Freelance Invoice Tracker",
+  "currency": "$",
+  "sheets": [
+    {
+      "name": "Invoices",
+      "columns": [
+        {"name": "Invoice Date", "type": "date"},
+        {"name": "Client", "type": "text", "width": 24},
+        {"name": "Project", "type": "text", "width": 26},
+        {"name": "Amount", "type": "currency"},
+        {"name": "Paid", "type": "currency"},
+        {"name": "Balance", "type": "formula", "formula": "{Amount}-N({Paid})", "format": "currency"},
+        {"name": "Due Date", "type": "date"},
+        {"name": "Status", "type": "choice", "choices": ["Draft", "Sent", "Part paid", "Paid", "Overdue"]}
+      ],
+      "summary": {"Client": "count", "Amount": "sum", "Paid": "sum", "Balance": "sum"},
+      "sample": [
+        ["2026-01-05", "Sample Client A", "Logo design", 800, 800, null, "2026-01-19", "Paid"],
+        ["2026-01-12", "Sample Client B", "Website copy", 1200, 400, null, "2026-01-26", "Part paid"],
+        ["2026-01-20", "Sample Client C", "Monthly retainer", 1500, 0, null, "2026-02-03", "Sent"]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Home Workout Log",
+  "sheets": [
+    {
+      "name": "Workouts",
+      "columns": [
+        {"name": "Date", "type": "date"},
+        {"name": "Exercise", "type": "choice", "choices": ["Push-ups", "Squats", "Plank", "Lunges", "Running", "Other"], "width": 18},
+        {"name": "Sets", "type": "number"},
+        {"name": "Reps per set", "type": "number"},
+        {"name": "Total reps", "type": "formula", "formula": "{Sets}*{Reps per set}", "format": "number"},
+        {"name": "Minutes", "type": "number"},
+        {"name": "Effort (1-10)", "type": "number"},
+        {"name": "Notes", "type": "text", "width": 30}
+      ],
+      "summary": {"Date": "count", "Total reps": "sum", "Minutes": "sum", "Effort (1-10)": "avg"},
+      "sample": [
+        ["2026-01-02", "Push-ups", 3, 12, null, 10, 6, "Sample row"],
+        ["2026-01-03", "Squats", 4, 15, null, 12, 7, "Sample row"],
+        ["2026-01-05", "Running", 1, 1, null, 30, 8, "Sample row"]
+      ]
+    }
+  ]
+}
