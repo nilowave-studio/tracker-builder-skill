@@ -20,9 +20,17 @@ Claude designs the columns, runs a small Python script, and hands you an `.xlsx`
 
 Open the real files in [`samples/`](samples/) to see how they behave.
 
+**What it does:** you describe a tracker in plain English, Claude builds the Excel file for you.
+
 ## Install
 
-**Claude.ai:** zip the `tracker-builder` folder, then go to Settings > Capabilities > Skills and upload the zip.
+**From your phone (easiest):**
+1. Open the [latest release](https://github.com/nilowave-studio/tracker-builder-skill/releases/latest) and download `tracker-builder-v1.0.0.zip`. Do not unzip it.
+2. Open claude.ai in your browser and go to Settings > Capabilities > Skills.
+3. Upload the zip. If you do not see Skills in the app, use the browser version.
+4. Start a chat and ask for a tracker.
+
+**Claude.ai on a computer:** zip the `tracker-builder` folder, then go to Settings > Capabilities > Skills and upload the zip.
 
 **Claude Code:** copy the `tracker-builder` folder into `~/.claude/skills/`.
 
